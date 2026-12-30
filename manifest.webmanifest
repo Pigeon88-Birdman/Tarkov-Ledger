@@ -1,0 +1,9 @@
+{
+  "name": "Raid Ledger",
+  "short_name": "RaidLedger",
+  "lang": "no",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#171b17",
+  "theme_color": "#20251f"
+}
